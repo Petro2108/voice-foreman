@@ -1,5 +1,5 @@
-name: zakaz_app
-description: Голосовой помощник закупок стройматериалов
+name: voice_foreman
+description: Голосовой Прораб — отчёты строительных бригад
 publish_to: 'none'
 version: 1.0.0+1
 

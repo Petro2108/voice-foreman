@@ -45,12 +45,12 @@ class _LoginScreenState extends State<LoginScreen> {
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
               const Text(
-                'ZakazApp',
+                'Голосовой Прораб',
                 style: TextStyle(fontSize: 36, fontWeight: FontWeight.bold),
               ),
               const SizedBox(height: 8),
               Text(
-                'Голосовой помощник закупок',
+                'Голосовые отчёты для строительных бригад',
                 style: TextStyle(fontSize: 16, color: Colors.grey[600]),
               ),
               const SizedBox(height: 64),

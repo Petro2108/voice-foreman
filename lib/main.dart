@@ -13,16 +13,16 @@ void main() async {
     anonKey: SupabaseConfig.anonKey,
   );
 
-  runApp(const ZakazApp());
+  runApp(const VoiceForeman());
 }
 
-class ZakazApp extends StatelessWidget {
-  const ZakazApp({super.key});
+class VoiceForeman extends StatelessWidget {
+  const VoiceForeman({super.key});
 
   @override
   Widget build(BuildContext context) {
     return MaterialApp.router(
-      title: 'ZakazApp',
+      title: 'Голосовой Прораб',
       theme: ThemeData(
         colorScheme: ColorScheme.fromSeed(seedColor: const Color(0xFF2563EB)),
         useMaterial3: true,
